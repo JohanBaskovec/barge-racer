@@ -4,6 +4,18 @@ export const de: Record<TranslationKey, string> = {
   you: 'Du',
   rotate: 'Bitte dreh dein Gerät ins Querformat',
 
+  'warning.title': 'Warnung',
+
+  'warning.text': 'Dieses Spiel wurde für eine Gruppe von Freiwilligen gemacht, die auf einem Schiff arbeiten. Es steckt voller unreifem Humor und alberner Insiderwitze, mit sexuellen und gewalttätigen Inhalten.',
+
+  'warning.quit': 'Beenden',
+
+  'warning.continue': 'Weiter',
+
+  'warning.closed': 'Du kannst diese Seite jetzt schließen.',
+
+  'warning.back': 'Doch weiterspielen',
+
   'title.play': 'Spielen',
 
   'common.back': 'Zurück',

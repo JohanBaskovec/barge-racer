@@ -6,6 +6,7 @@ import { widthFor } from './view/layout';
 import { itemName } from './i18n';
 import { BoatSelectScene } from './scenes/BoatSelectScene';
 import { BootScene } from './scenes/BootScene';
+import { WarningScene } from './scenes/WarningScene';
 import { DebugScene } from './scenes/DebugScene';
 import { HudScene } from './scenes/HudScene';
 import { OptionsScene } from './scenes/OptionsScene';
@@ -35,7 +36,7 @@ const game = new Phaser.Game({
   // HTML text fields (player name, room code) on the online screen.
   dom: { createContainer: true },
   render: { antialias: true },
-  scene: [BootScene, TitleScene, BoatSelectScene, ModeScene, TrackSelectScene, CupSetupScene, BattleSetupScene, RaceScene, HudScene, ResultsScene, StandingsScene, OptionsScene, OnlineScene, LobbyScene, SectionScene, DebugScene],
+  scene: [BootScene, WarningScene, TitleScene, BoatSelectScene, ModeScene, TrackSelectScene, CupSetupScene, BattleSetupScene, RaceScene, HudScene, ResultsScene, StandingsScene, OptionsScene, OnlineScene, LobbyScene, SectionScene, DebugScene],
 });
 
 /**

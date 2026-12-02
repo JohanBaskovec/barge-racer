@@ -6,6 +6,18 @@ export const en = {
   you: 'You',
   rotate: 'Please rotate your device to landscape',
 
+  'warning.title': 'Warning',
+
+  'warning.text': 'This game was made for a group of volunteers working on a boat. It is full of immature humour and silly inside jokes, with sexual and violent content.',
+
+  'warning.quit': 'Quit',
+
+  'warning.continue': 'Continue',
+
+  'warning.closed': 'You can close this page now.',
+
+  'warning.back': 'I changed my mind',
+
   'title.play': 'Play',
 
   'common.back': 'Back',

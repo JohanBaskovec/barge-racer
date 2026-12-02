@@ -4,6 +4,18 @@ export const es: Record<TranslationKey, string> = {
   you: 'Tú',
   rotate: 'Gira tu dispositivo a horizontal',
 
+  'warning.title': 'Advertencia',
+
+  'warning.text': 'Este juego se hizo para un grupo de voluntarios que trabajan en un barco. Está lleno de humor inmaduro y bromas internas tontas, con contenido sexual y violento.',
+
+  'warning.quit': 'Salir',
+
+  'warning.continue': 'Continuar',
+
+  'warning.closed': 'Ya puedes cerrar esta página.',
+
+  'warning.back': 'He cambiado de opinión',
+
   'title.play': 'Jugar',
 
   'common.back': 'Volver',

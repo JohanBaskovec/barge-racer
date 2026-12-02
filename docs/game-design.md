@@ -289,6 +289,12 @@ No accounts, no server, no purchases.
 
 ## Screens
 
+0. **Warning** (the first time only, until Continue is pressed; remembered in `localStorage`):
+   the game was made for a group of volunteers working on a boat, and is full of immature humour,
+   silly inside jokes, sexual and violent content. **Quit** closes the page where the browser
+   allows it (an installed app), otherwise says it can be closed (with "I changed my mind");
+   **Continue** goes on to where the game was heading: the title, or an invite link's room. The
+   language buttons are there too. Skipped with the `?debug=1` flags.
 1. **Title**: logo, **Play**, **Play online** and **Options** buttons, language and fullscreen
    buttons, the version number, and boats racing along a canal at the bottom. The first press
    unlocks audio on mobile and, on phones and tablets, goes fullscreen.

@@ -4,6 +4,18 @@ export const fr: Record<TranslationKey, string> = {
   you: 'Vous',
   rotate: 'Tournez votre appareil en mode paysage',
 
+  'warning.title': 'Avertissement',
+
+  'warning.text': 'Ce jeu a été fait pour une bande de bénévoles qui travaillent sur un bateau. Il est plein d\'humour immature et de blagues internes débiles, avec du contenu sexuel et violent.',
+
+  'warning.quit': 'Quitter',
+
+  'warning.continue': 'Continuer',
+
+  'warning.closed': 'Vous pouvez fermer cette page.',
+
+  'warning.back': 'J\'ai changé d\'avis',
+
   'title.play': 'Jouer',
 
   'common.back': 'Retour',
